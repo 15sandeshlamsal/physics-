@@ -1,0 +1,6 @@
+{
+  "name": "AtomCraft 3D - Interactive Atomic Structure & Electron Configuration",
+  "description": "Interactive 3D chemistry atomic model visualizer and builder. Configure protons, neutrons, and electrons, customize shell distributions, explore periodic table elements, and inspect 3D electron orbitals and shells.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

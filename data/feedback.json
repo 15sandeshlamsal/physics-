@@ -1,0 +1,101 @@
+[
+  {
+    "id": "fb-1793851173509-fx768",
+    "name": "Sandesh Lamsal",
+    "rating": 5,
+    "category": "visuals",
+    "comment": "Awesome 3D atom model and chemical bonding animations!",
+    "tags": [
+      "⚛️ 3D Orbitals",
+      "⚖️ AMU Calculator"
+    ],
+    "atomContext": null,
+    "createdAt": "2026-11-05T03:59:33.509Z",
+    "likes": 1
+  },
+  {
+    "id": "fb-seed-1",
+    "name": "Dr. Marcus Vance",
+    "email": "marcus.vance@mit.edu",
+    "rating": 5,
+    "category": "bonding-lab",
+    "comment": "The shared electron pair animations in the 3D covalent bonding lab are spectacular for teaching. Visualizing the difference between nonpolar H2 and polar H2O with real electronegativity deltas is top-notch.",
+    "tags": [
+      "🧪 Chemical Bonding",
+      "🎓 Educational",
+      "⚛️ 3D Orbitals"
+    ],
+    "atomContext": {
+      "elementName": "Oxygen",
+      "symbol": "O",
+      "protons": 8,
+      "neutrons": 8,
+      "electrons": 8
+    },
+    "createdAt": "2026-11-03T23:59:27.675Z",
+    "likes": 19
+  },
+  {
+    "id": "fb-seed-2",
+    "name": "Sofia Al-Hassan",
+    "email": "sofia.chem@oxford.ac.uk",
+    "rating": 5,
+    "category": "amu-calculator",
+    "comment": "The high-precision AMU calculator using the liquid drop formula with mass defect (Δm) and Einstein binding energy (E=mc²) matches our nuclear physics problem sets down to 6 decimals. Brilliant work!",
+    "tags": [
+      "⚖️ AMU Calculator",
+      "⚡ High Precision"
+    ],
+    "atomContext": {
+      "elementName": "Carbon",
+      "symbol": "C",
+      "protons": 6,
+      "neutrons": 6,
+      "electrons": 6
+    },
+    "createdAt": "2026-11-04T13:59:27.675Z",
+    "likes": 24
+  },
+  {
+    "id": "fb-seed-3",
+    "name": "Liam Chen",
+    "email": "liam.c@berkeley.edu",
+    "rating": 5,
+    "category": "visuals",
+    "comment": "Real-time Hund’s rule spin diagrams alongside the 3D Bohr and quantum probability lobes make subshell filling completely intuitive. Adding and removing electrons is buttery smooth.",
+    "tags": [
+      "⚛️ 3D Orbitals",
+      "⚡ Real-time Ions"
+    ],
+    "atomContext": {
+      "elementName": "Sodium",
+      "symbol": "Na",
+      "protons": 11,
+      "neutrons": 12,
+      "electrons": 10
+    },
+    "createdAt": "2026-11-04T21:59:27.675Z",
+    "likes": 12
+  },
+  {
+    "id": "fb-seed-4",
+    "name": "Maya Patel",
+    "email": "maya.p@highschool.edu",
+    "rating": 5,
+    "category": "educational",
+    "comment": "I aced my AP Chemistry quiz on ions and isotopes thanks to this tool! Being able to see cations vs anions in 3D is 100x better than static textbook drawings.",
+    "tags": [
+      "🎓 Educational",
+      "⚡ Real-time Ions"
+    ],
+    "atomContext": {
+      "elementName": "Chlorine",
+      "symbol": "Cl",
+      "protons": 17,
+      "neutrons": 18,
+      "electrons": 18
+    },
+    "createdAt": "2026-11-05T01:59:27.675Z",
+    "likes": 8
+  }
+]

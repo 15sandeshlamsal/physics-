@@ -1,0 +1,41 @@
+[
+  {
+    "id": "msg-1793849515854-x4rcw",
+    "name": "Dr. Marcus Vance",
+    "email": "marcus.vance@mit.edu",
+    "subject": "Excited about the 3D Molecular Bonding",
+    "category": "feedback",
+    "message": "Hello Sandesh! The electron transfer simulation in NaCl is brilliant. Can you also add a feature for multi-atom ionic crystal lattices?",
+    "contextAtom": {
+      "elementName": "Carbon",
+      "symbol": "C",
+      "protons": 6,
+      "neutrons": 6,
+      "electrons": 6
+    },
+    "createdAt": "2026-11-05T03:31:55.854Z",
+    "read": true,
+    "starred": false,
+    "ownerReply": "Thank you Dr. Vance! Multi-atom ionic crystal lattices are in active development.",
+    "repliedAt": "2026-11-05T03:32:39.060Z"
+  },
+  {
+    "id": "msg-seed-1",
+    "name": "Elena Rostova",
+    "email": "elena.student@univ-chem.edu",
+    "subject": "Loved the 3D Bohr to Quantum orbital visualization!",
+    "category": "feedback",
+    "message": "Hello! I am a chemistry educator. This 3D atom simulation with the Hund’s rule spin diagrams is fantastic for my students. Could you add flame test emission spectrum colors next?",
+    "contextAtom": {
+      "elementName": "Sodium",
+      "symbol": "Na",
+      "protons": 11,
+      "neutrons": 12,
+      "electrons": 10
+    },
+    "createdAt": "2026-11-05T01:31:12.494Z",
+    "read": false,
+    "starred": true,
+    "ownerReply": null
+  }
+]
